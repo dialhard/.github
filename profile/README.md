@@ -4,7 +4,7 @@ Real international phone lines, browser calling, SMS, voicemails, website callba
 
 ## Open-source integrations
 
-All public Dialhard wrappers, clients, and agent skills live in [**Dialhard/integrations**](https://github.com/Dialhard/integrations):
+All public Dialhard wrappers, clients, and agent skills live in [**dialhard/integrations**](https://github.com/dialhard/integrations):
 
 | Package | What it does | License |
 |---|---|---|
@@ -17,7 +17,7 @@ All public Dialhard wrappers, clients, and agent skills live in [**Dialhard/inte
 ## Connect your AI agent
 
 - **Claude Code:** `claude mcp add --transport http dialhard https://mcp.dialhard.com/assistant`
-- **Agent skills:** `npx skills add Dialhard/integrations`
+- **Agent skills:** `npx skills add dialhard/integrations`
 - **Public MCP (no auth):** `https://mcp.dialhard.com/mcp`
 - **Authenticated MCP (OAuth 2.1 PKCE / PAT):** `https://mcp.dialhard.com/assistant`
 
