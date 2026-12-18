@@ -1,30 +1,39 @@
 # Dialhard
 
-Real international phone lines, browser calling, SMS, voicemails, website callbacks, and AI phone assistants — built for humans and AI agents.
+Dialhard gives you international phone numbers, browser calling, SMS, voicemails, and AI phone assistants.
 
-## Open-source integrations
+## Open-source packages
 
-All public Dialhard wrappers, clients, and agent skills live in [**dialhard/integrations**](https://github.com/dialhard/integrations):
+We publish our client wrappers, embed scripts, MCP manifest, and agent skills in [dialhard/integrations](https://github.com/dialhard/integrations).
 
 | Package | What it does | License |
 |---|---|---|
-| **Click-to-Dial Extension** | Call or text `tel:` / `sms:` links and selected numbers from Chrome, Brave, Edge, and Firefox | MIT |
-| **Dialhard Callbacks (WordPress)** | Add a `[dialhard_callback]` button or footer callback widget to any WordPress site | GPL-2.0-or-later |
-| **`@dialhard/embed`** | Shadow DOM calling-rate calculator and website callback widget SDK | MIT |
-| **MCP Server Manifest** | Official Model Context Protocol manifest (`com.dialhard/mcp`) for `https://mcp.dialhard.com` | MIT |
-| **Agent Skills** | Installable `SKILL.md` guides for Claude Code, Codex, Cursor, VS Code, OpenCode, and OpenClaw | MIT |
+| Click-to-Dial extension | Call or text `tel:` and `sms:` links from Chrome, Brave, Edge, and Firefox | MIT |
+| Dialhard Callbacks | WordPress plugin for a `[dialhard_callback]` button or footer callback widget | GPL-2.0-or-later |
+| `@dialhard/embed` | Shadow DOM calling-rate calculator and website callback widget | MIT |
+| MCP server manifest | Official Model Context Protocol manifest (`com.dialhard/mcp`) | MIT |
+| Agent skill | Installable `SKILL.md` for Claude Code, Codex, Cursor, VS Code, OpenCode, and OpenClaw | MIT |
 
-## Connect your AI agent
+## Connect an AI agent
 
-- **Claude Code:** `claude mcp add --transport http dialhard https://mcp.dialhard.com/assistant`
-- **Agent skills:** `npx skills add dialhard/integrations`
-- **Public MCP (no auth):** `https://mcp.dialhard.com/mcp`
-- **Authenticated MCP (OAuth 2.1 PKCE / PAT):** `https://mcp.dialhard.com/assistant`
+For Claude Code:
+
+```bash
+claude mcp add --transport http dialhard https://mcp.dialhard.com/assistant
+```
+
+To install the agent skill:
+
+```bash
+npx skills add dialhard/integrations
+```
+
+The authenticated MCP server (OAuth 2.1 PKCE or personal access token) lives at `https://mcp.dialhard.com/assistant`. Anonymous rate, coverage, and docs lookups run at `https://mcp.dialhard.com/mcp`.
 
 ## Links
 
-- Website: [dialhard.com](https://dialhard.com)
-- Developer & MCP docs: [dialhard.com/developers](https://dialhard.com/developers) · [MCP reference](https://dialhard.com/developers/mcp)
-- Agent setup guides: [dialhard.com/developers/agent-setup](https://dialhard.com/developers/agent-setup)
-- Browser extension: [dialhard.com/browser-extension](https://dialhard.com/browser-extension)
-- Security & bug bounty: [dialhard.com/bug_bounty.html](https://dialhard.com/bug_bounty.html)
+- [dialhard.com](https://dialhard.com)
+- [Developer docs](https://dialhard.com/developers) and [MCP reference](https://dialhard.com/developers/mcp)
+- [Agent setup guides](https://dialhard.com/developers/agent-setup)
+- [Browser extension](https://dialhard.com/browser-extension)
+- [Bug bounty and security](https://dialhard.com/bug_bounty.html)

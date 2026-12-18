@@ -1,18 +1,15 @@
-# Security Policy
+# Security policy
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
-Please do **not** open public GitHub issues for security vulnerabilities.
-
-Report findings privately to **security@dialhard.com** with the subject line:
+Do not open a public GitHub issue for security bugs. Email security@dialhard.com with this subject line:
 
 ```
 Bug Bounty Submission: [Vulnerability Type] - [Affected Feature/URL]
 ```
 
-Full scope, safe-harbor terms, response timelines, and reward guidelines are published in the [Dialhard Bug Bounty Program](https://dialhard.com/bug_bounty.html).
+Full scope, safe-harbor terms, and reward ranges are listed in the [Dialhard bug bounty policy](https://dialhard.com/bug_bounty.html).
 
-## Response Targets
+## Response times
 
-- Acknowledgement within **3 business days**
-- Initial triage and validation within **10 business days**
+We acknowledge reports within 3 business days and finish initial triage within 10 business days.

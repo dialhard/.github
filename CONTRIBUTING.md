@@ -1,11 +1,9 @@
-# Contributing to Dialhard Open Source
+# Contributing
 
-Thanks for taking an interest in Dialhard's open-source integrations.
+We mirror [dialhard/integrations](https://github.com/dialhard/integrations) automatically from our main repository so the browser extension, WordPress plugin, embed script, and MCP tests stay in sync with the live service.
 
-## How this organization works
+Open a GitHub issue in `dialhard/integrations` for bugs or feature requests. Include reproduction steps when you can.
 
-Public packages in [`dialhard/integrations`](https://github.com/dialhard/integrations) are mirrored automatically from an explicit allowlist in Dialhard's internal repository so that browser, WordPress, embed, MCP, and Rails contract tests stay in sync.
+Pull requests are welcome too. Because `dialhard/integrations` is a one-way mirror, we apply accepted patches upstream and they land on `main` in the next sync, with credit in the release notes.
 
-- **Bug reports & feature requests:** Open a GitHub issue in the relevant repository with reproduction steps.
-- **Pull requests:** PRs are welcome. Because [`dialhard/integrations`](https://github.com/dialhard/integrations) is a one-way mirror, accepted fixes are applied upstream and appear on `main` in the next mirror sync (with author credit preserved in the release notes).
-- **Security issues:** Please follow [SECURITY.md](./SECURITY.md) instead of opening a public issue.
+For security bugs, follow [SECURITY.md](./SECURITY.md) instead of opening a public issue.
